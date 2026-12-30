@@ -585,15 +585,27 @@
   "vercelAlias": "https://aliaspad.vercel.app",
   "vercelProject": "aliaspad",
   "vercelProjectId": "prj_2wAhxJPGmlOwVQ0k266ohUuETYvQ",
-  "deploymentId": "dpl_3mws9D1DWD73234dSnvNBwGGHD63",
-  "deploymentUrl": "aliaspad-7hc68m33w-cryptolover10ks-projects.vercel.app",
+  "deploymentId": "dpl_A7WiMWS2mBhkJfjcGEXC1W6RcRtS",
+  "deploymentUrl": "aliaspad-fr0a1s8b3-cryptolover10ks-projects.vercel.app",
   "domainVerified": true,
   "state": "READY"
  },
  "ipfs": {
-  "status": "placeholder-not-pinned",
-  "cid": "bafkreig4y5nwb4izyilbbmiydumvkld446d4k7j4ohg3x3q2lfel3fo4yq",
-  "note": "No IPFS pinning wired. Demo launches carry this labelled placeholder CID; real metadata needs Flap gateway upload or a pinning account (Pinata/web3.storage) approved by Francis."
+  "status": "pinned-via-flap-gateway",
+  "uploadApi": "funcs.flap.sh/api/upload (no account)",
+  "gateway": "https://flap.mypinata.cloud/ipfs/<cid>",
+  "gatewayVerifiedDate": "2026-12-30",
+  "ademoMetadataCid": "bafkreigshxgxcpgufapuortak5mwculoilcbqzmut57zqn7qo7bgjun6ry",
+  "ademoMetadataGatewayUrl": "https://flap.mypinata.cloud/ipfs/bafkreigshxgxcpgufapuortak5mwculoilcbqzmut57zqn7qo7bgjun6ry",
+  "arefMetadataCid": "bafkreib36ceofix2ldvxvdohanl3i46og3lnj4hemtj7mpneul352gghbq",
+  "arefMetadataGatewayUrl": "https://flap.mypinata.cloud/ipfs/bafkreib36ceofix2ldvxvdohanl3i46og3lnj4hemtj7mpneul352gghbq",
+  "imageCid": "bafkreiakt74i4ve5ti2niowrqpfl2vqptryh4655mbedjyasm3ezj5apym",
+  "imageGatewayUrl": "https://flap.mypinata.cloud/ipfs/bafkreiakt74i4ve5ti2niowrqpfl2vqptryh4655mbedjyasm3ezj5apym",
+  "imageSource": "docs/submission/aliaspad-logo-512.png",
+  "frontendDefaultCid": "bafkreigshxgxcpgufapuortak5mwculoilcbqzmut57zqn7qo7bgjun6ry",
+  "immutabilityNote": "PrivateLauncher.meta is set only in initialize (contracts/src/PrivateLauncher.sol:198), no setter. ADEMO/AREF were launched before pinning with placeholder CID bafkreig4y5nwb4izyilbbmiydumvkld446d4k7j4ohg3x3q2lfel3fo4yq on-chain; that cannot be changed and they may look broken in Flap UI. Do not claim ADEMO/AREF metadata fixed. New launches default to the pinned ADEMO metadata CID; Create screen accepts a user-pinned CID override.",
+  "demoLaunchPlaceholderCid": "bafkreig4y5nwb4izyilbbmiydumvkld446d4k7j4ohg3x3q2lfel3fo4yq",
+  "demoLaunchRecordsRetainPlaceholder": true
  },
  "demoCompletion": {
   "seededDemo": true,

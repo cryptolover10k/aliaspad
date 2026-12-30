@@ -97,7 +97,7 @@ when it landed the same day (factory enumeration via `PrivateLauncherCreated`
   the deployed configuration.
 - **Not yet exercised:** a wallet-signed transaction from this UI itself,
   relayer POST (no relayer deployed; copy-payload/self-submit labelled),
-  IPFS pinning (placeholder CID labelled), phone proving time.
+  in-browser IPFS upload/pinning (Create defaults to real metadata pinned via Flap gateway, paste-your-own CID override; ADEMO/AREF demo launches carry an immutable placeholder CID from before pinning), phone proving time.
 - Privacy copy is deliberately honest: creator address public on Flap,
   small-anonymity-set warning under 20 deposits, timing/Sybil limits stated
   where they bite, “privacy-preserving, not 100% privacy.”

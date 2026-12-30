@@ -18,8 +18,8 @@
  "create": {
   "_mode_comment": "portal-newLauncher: Portal.newLauncher(factory, abi.encode(PrivateLauncherConfig single tuple)).",
   "_salt_comment": "Salt mining predicts token = CREATE2(Portal, salt, tokenInitCodeHash) where init code is the EIP-1167 clone of Flap token impl 0x7777c57ff7dc441c1715b2e36fa581c48B782222. Verified against the spike token address.",
-  "metadataPlaceholderCid": "bafkreig4y5nwb4izyilbbmiydumvkld446d4k7j4ohg3x3q2lfel3fo4yq",
-  "_metadata_comment": "PLACEHOLDER CID, not pinned AliasPad metadata. No IPFS pinning wired; demo tokens carry this placeholder and will look broken in Flap UI until real metadata is pinned.",
+  "metadataDefaultCid": "bafkreigshxgxcpgufapuortak5mwculoilcbqzmut57zqn7qo7bgjun6ry",
+  "_metadata_comment": "Real AliasPad metadata pinned via Flap upload API (funcs.flap.sh/api/upload), verified retrievable via https://flap.mypinata.cloud/ipfs/<cid> on 2026-12-30. New launches default to this CID; paste your own CID to override. ADEMO/AREF demo launches were created before pinning with placeholder CID bafkreig4y5nwb4izyilbbmiydumvkld446d4k7j4ohg3x3q2lfel3fo4yq immutable on-chain (PrivateLauncher.meta set only in initialize, no setter) and may look broken in Flap UI.",
   "mode": "portal-newLauncher",
   "saltLockFeeTbnb": "0.005",
   "tokenDeployer": "0x000042108465206185A077Edc3F3fd2b49060000",

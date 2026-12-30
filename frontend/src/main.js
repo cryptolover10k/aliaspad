@@ -50,7 +50,7 @@ function launchCard(l) {
       ${l.sample ? '<span class="badge sample">SAMPLE DATA</span>' : '<span class="badge live">BSC TESTNET</span>'}
     </div>
     <p class="muted small" style="margin:8px 0 0">${l.status === 'launched' ? 'Launched — claims open' : l.status === 'refunding' ? 'Target missed — refunds open' : `Epoch ${l.epoch} · ${countdown(l.epochEndsAt)}`} · cap ${l.capPerAlias} tickets / alias</p>
-    ${l.demo ? '<p class="muted small" style="margin:4px 0 0">Demo launch — aliases seeded by the builder to complete the raise, not organic users.</p>' : ''}
+    ${l.demo ? '<p class="muted small" style="margin:4px 0 0">Demo launch — aliases seeded by the builder to complete the raise, not organic users. Its on-chain metadata is a placeholder CID (launched before real metadata was pinned; immutable).</p>' : ''}
     <div class="bar"><i style="width:${pct}%"></i></div>
     <div class="kv"><span>Raised / target</span><b>${fmt(l.raisedTbnb)} / ${fmt(l.targetTbnb)} tBNB</b></div>
     <div class="kv"><span>Anonymity set (pool deposits)</span><b>${l.anonymitySet ?? 'unknown'}${l.anonymityFromChain ? ' · from chain' : l.sample ? ' · sample' : ''}</b></div>
@@ -118,7 +118,7 @@ async function screenLaunchDetail(id) {
       ${l.sample ? '<span class="badge sample">SAMPLE DATA</span>' : '<span class="badge live">BSC TESTNET · chain 97</span>'}
     </div>
     <p class="muted">${l.status === 'launched' ? 'Launched — reserve claims open.' : l.status === 'refunding' ? 'Target missed — refunds open.' : `Epoch ${l.epoch} · ${countdown(l.epochEndsAt)} · same ticket terms for everyone; the raise is hard-capped at target — the filling buy launches, later buys revert and notes stay unspent (no pro-rata).`}</p>
-    ${l.demo ? '<p class="muted small">Demo launch — the aliases below were seeded by the builder to complete the raise, not organic users. Every deposit, buy and claim is a real BSC Testnet transaction.</p>' : ''}
+    ${l.demo ? '<p class="muted small">Demo launch — the aliases below were seeded by the builder to complete the raise, not organic users. Every deposit, buy and claim is a real BSC Testnet transaction. Its on-chain metadata is a placeholder CID: it launched before real metadata was pinned and the meta field is immutable, so it may look broken in the Flap UI. New launches default to the real pinned metadata CID (see Create).</p>' : ''}
     ${anonymityWarning(l)}
     <div class="two">
       <div class="card">
@@ -177,8 +177,8 @@ function screenCreate() {
         <div><label>Shielded pool</label><input value="${esc(cfg.contracts.shieldedPool || '(set in config.json at integration)')}" disabled /></div>
       </div>
       <label>Metadata CID (IPFS) — logo + description</label>
-      <input id="cMeta" placeholder="${esc(cfg.create.metadataPlaceholderCid)}" />
-      <p class="muted small">No pinning is wired in this build: paste a CID you pinned yourself (Pinata / web3.storage / Flap gateway), or leave blank to use the labelled placeholder CID — the token will look broken in Flap's UI until real metadata is pinned. Placeholder: <span class="mono">${esc(cfg.create.metadataPlaceholderCid)}</span></p>
+      <input id="cMeta" placeholder="${esc(cfg.create.metadataDefaultCid)}" />
+      <p class="muted small">Leave blank to use the default: real AliasPad metadata pinned via the Flap gateway — <a href="https://flap.mypinata.cloud/ipfs/${esc(cfg.create.metadataDefaultCid)}" target="_blank" rel="noopener"><span class="mono">${esc(cfg.create.metadataDefaultCid)}</span></a>. Or paste your own pinned CID to override. <b>Metadata is immutable once the launch is created</b> (set at initialization, no setter) — check your CID before submitting. Note: the ADEMO/AREF demo launches predate pinning and carry a placeholder CID on-chain, so they may look broken in Flap's UI; that cannot be changed.</p>
       <label>Salt (token address must end in 7777)</label>
       <div class="row">
         <button class="btn ghost" id="mineBtn">Mine salt client-side</button>
@@ -199,7 +199,7 @@ function screenCreate() {
   const form = () => ({
     name: document.getElementById('cName').value.trim(),
     symbol: document.getElementById('cSymbol').value.trim().toUpperCase(),
-    meta: document.getElementById('cMeta').value.trim() || cfg.create.metadataPlaceholderCid,
+    meta: document.getElementById('cMeta').value.trim() || cfg.create.metadataDefaultCid,
     targetTbnb: document.getElementById('cTarget').value,
     epochMinutes: Number(document.getElementById('cEpoch').value),
     capPerAlias: Number(document.getElementById('cCap').value),

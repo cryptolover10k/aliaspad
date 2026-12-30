@@ -202,7 +202,7 @@ not a footnote to hide.
   under 8 aliases (seeded by me, labelled), graduated into its Flap pool,
   with 3 reserve claims paid by ZK proof and 29 tickets still claimable.
 - Honest limits are in the UI where they bite (small anonymity set, Sybil
-  cap, placeholder metadata CID, no relayer deployed), not only in this file.
+  cap, demo-launch placeholder metadata CID, no relayer deployed), not only in this file.
 
 ## Architecture
 
@@ -285,11 +285,23 @@ beacon, then redeploy verifiers.**
   user's. **No relayer is deployed** — the UI offers copy-payload /
   self-submit, labelled, and self-submitting from the deposit wallet weakens
   unlinkability by timing/gas.
-- **IPFS metadata is a labelled placeholder.** Demo tokens carry the
-  placeholder CID `bafkreig4y5…fo4yq`, which is *not* pinned AliasPad
-  metadata; they will look broken in Flap's UI until real logo/metadata is
-  pinned through Flap's gateway or a pinning account. The Create screen
-  accepts a CID you pinned yourself and labels the placeholder.
+- **IPFS metadata: real metadata is pinned, but the demo launches carry an
+  immutable placeholder.** Real AliasPad metadata (logo + description) is
+  pinned via Flap's upload API and verified retrievable through Flap's
+  gateway on 2026-12-30: ADEMO metadata
+  [`bafkreigshxgxcpgufapuortak5mwculoilcbqzmut57zqn7qo7bgjun6ry`](https://flap.mypinata.cloud/ipfs/bafkreigshxgxcpgufapuortak5mwculoilcbqzmut57zqn7qo7bgjun6ry),
+  AREF metadata
+  [`bafkreib36ceofix2ldvxvdohanl3i46og3lnj4hemtj7mpneul352gghbq`](https://flap.mypinata.cloud/ipfs/bafkreib36ceofix2ldvxvdohanl3i46og3lnj4hemtj7mpneul352gghbq),
+  logo image
+  [`bafkreiakt74i4ve5ti2niowrqpfl2vqptryh4655mbedjyasm3ezj5apym`](https://flap.mypinata.cloud/ipfs/bafkreiakt74i4ve5ti2niowrqpfl2vqptryh4655mbedjyasm3ezj5apym).
+  New launches from the Create screen default to the pinned ADEMO metadata
+  CID, or you can paste your own pinned CID to override. **However, ADEMO
+  and AREF themselves were launched before pinning** with the placeholder
+  CID `bafkreig4y5nwb4izyilbbmiydumvkld446d4k7j4ohg3x3q2lfel3fo4yq`.
+  `PrivateLauncher.meta` is set only in `initialize` and has no setter, so
+  that placeholder is immutable on-chain and cannot be fixed — ADEMO/AREF
+  may look broken in Flap's UI. Metadata is likewise immutable for any new
+  launch once created, so check your CID before submitting.
 - **Tax dispatch is fork-proven only.** Buy-tax accrual was exercised on
   real testnet in the spike; dispatch to fee slots was not (below the
   liquidation threshold).
