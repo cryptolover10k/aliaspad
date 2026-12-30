@@ -1,0 +1,52 @@
+{
+ "generated": "2026-12-30",
+ "note": "Fresh single-contribution phase-2 ceremony artifacts (2026-12-30), NOT spike artifacts. Single-contribution limit disclosed in docs/ceremony.md; testnet only. Public-input order is circuit declaration order.",
+ "circuits": {
+  "alias_buy": {
+   "wasm": "alias_buy.wasm",
+   "zkey": "alias_buy.zkey",
+   "vk": "alias_buy_vk.json",
+   "publicInputs": [
+    "root",
+    "nullifierHash",
+    "aliasId",
+    "launchId",
+    "epoch"
+   ],
+   "privateInputs": [
+    "k",
+    "s",
+    "id",
+    "pathElements[20]",
+    "pathIndices[20]"
+   ],
+   "sha256": {
+    "wasm": "c4255d7397fb3fa66516c1341da07a1057aaa7cc5e2e27af37cb0ed8370e1082",
+    "zkey": "f893849c546d5da69e37895f20be4638723039b9b92bed23690e782ad851783c"
+   }
+  },
+  "alias_claim": {
+   "wasm": "alias_claim.wasm",
+   "zkey": "alias_claim.zkey",
+   "vk": "alias_claim_vk.json",
+   "publicInputs": [
+    "buyRoot",
+    "claimNullifier",
+    "launchId",
+    "recipient",
+    "mode"
+   ],
+   "privateInputs": [
+    "id",
+    "pathElements[20]",
+    "pathIndices[20]"
+   ],
+   "sha256": {
+    "wasm": "bb1068192a838487c87d4db5817bc342d5b63e909f7f26e0e9e32c0f03647170",
+    "zkey": "81773a0a6428d43f7d635e810ac2c6ab937558bb466735f8e0fc03456df4eb72"
+   }
+  }
+ },
+ "treeDepth": 20,
+ "poseidon": "circomlib Poseidon over BN254 scalar field; zero leaf = 0"
+}

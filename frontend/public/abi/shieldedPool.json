@@ -1,0 +1,175 @@
+[
+ {
+  "type": "function",
+  "name": "deposit",
+  "stateMutability": "payable",
+  "inputs": [
+   {
+    "name": "commitment",
+    "type": "uint256"
+   }
+  ],
+  "outputs": [
+   {
+    "type": "uint256"
+   }
+  ]
+ },
+ {
+  "type": "function",
+  "name": "depositCount",
+  "stateMutability": "view",
+  "inputs": [],
+  "outputs": [
+   {
+    "type": "uint256"
+   }
+  ]
+ },
+ {
+  "type": "function",
+  "name": "nextLeafIndex",
+  "stateMutability": "view",
+  "inputs": [],
+  "outputs": [
+   {
+    "type": "uint256"
+   }
+  ]
+ },
+ {
+  "type": "function",
+  "name": "currentRoot",
+  "stateMutability": "view",
+  "inputs": [],
+  "outputs": [
+   {
+    "type": "uint256"
+   }
+  ]
+ },
+ {
+  "type": "function",
+  "name": "DENOM",
+  "stateMutability": "view",
+  "inputs": [],
+  "outputs": [
+   {
+    "type": "uint256"
+   }
+  ]
+ },
+ {
+  "type": "event",
+  "name": "Deposit",
+  "inputs": [
+   {
+    "name": "commitment",
+    "type": "uint256",
+    "indexed": true
+   },
+   {
+    "name": "leafIndex",
+    "type": "uint256",
+    "indexed": false
+   },
+   {
+    "name": "root",
+    "type": "uint256",
+    "indexed": false
+   }
+  ]
+ },
+ {
+  "type": "event",
+  "name": "NoteSpent",
+  "inputs": [
+   {
+    "name": "launchId",
+    "type": "uint256",
+    "indexed": true
+   },
+   {
+    "name": "aliasId",
+    "type": "uint256",
+    "indexed": false
+   },
+   {
+    "name": "epoch",
+    "type": "uint256",
+    "indexed": false
+   }
+  ]
+ },
+ {
+  "type": "event",
+  "name": "LaunchRegistered",
+  "inputs": [
+   {
+    "name": "launchId",
+    "type": "uint256",
+    "indexed": true
+   },
+   {
+    "name": "launcher",
+    "type": "address",
+    "indexed": true
+   }
+  ]
+ },
+ {
+  "type": "error",
+  "name": "WrongValue",
+  "inputs": []
+ },
+ {
+  "type": "error",
+  "name": "DuplicateCommitment",
+  "inputs": []
+ },
+ {
+  "type": "error",
+  "name": "CommitmentOutOfField",
+  "inputs": []
+ },
+ {
+  "type": "error",
+  "name": "TreeFull",
+  "inputs": []
+ },
+ {
+  "type": "error",
+  "name": "UnknownRoot",
+  "inputs": []
+ },
+ {
+  "type": "error",
+  "name": "NullifierSpent",
+  "inputs": []
+ },
+ {
+  "type": "error",
+  "name": "InvalidProof",
+  "inputs": []
+ },
+ {
+  "type": "error",
+  "name": "NotRegisteredLauncher",
+  "inputs": []
+ },
+ {
+  "type": "error",
+  "name": "FactoryNotAuthorized",
+  "inputs": []
+ },
+ {
+  "type": "error",
+  "name": "LaunchAlreadyRegistered",
+  "inputs": []
+ },
+ {
+  "type": "error",
+  "name": "InvalidDenom",
+  "inputs": []
+ }
+]

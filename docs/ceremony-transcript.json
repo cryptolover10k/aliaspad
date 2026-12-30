@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-30",
+ "phase1": {
+  "file": "powersOfTau28_hez_final_14.ptau",
+  "source": "Hermez public powers-of-tau ceremony (carried from spike build)",
+  "sha256": "489be9e5ac65d524f7b1685baac8a183c6e77924fdb73d2b8105e335f277895d"
+ },
+ "phase2": {
+  "contributions": 1,
+  "contributor": "AliasPad builder (single contribution, disclosed — see docs/ceremony.md)",
+  "entropy": "crypto.randomBytes generated in-process at ceremony time; never printed or stored"
+ },
+ "circuits": {
+  "alias_buy": {
+   "source": "circuits/alias_buy.circom",
+   "sourceSha256": "27fdf8768166efe60634dededfa4b13e875b6d4a49d459e67d9fa4c169f92bcf",
+   "r1csSha256": "2915afabefa164fa1a194d84dbd0aca27436b09760b8f67a7ea6e3b7fc8285e1",
+   "wasmSha256": "c4255d7397fb3fa66516c1341da07a1057aaa7cc5e2e27af37cb0ed8370e1082",
+   "zkeyInitialSha256": "97e01608febd0ca9be3bbbe727eed192f66aa619b628d264f38485c3944ba0b9",
+   "zkeyFinalSha256": "f893849c546d5da69e37895f20be4638723039b9b92bed23690e782ad851783c",
+   "verificationKeySha256": "be08fe155f62f090ba227586eb6cc9632e006459827e74afbbafad01bf3b82d0",
+   "verifierSolSha256": "b1695722043c997ae0ead4ad45dbaadee41a15bcb95ef608384da3d1d58d2a5f",
+   "verifyFromR1cs": true
+  },
+  "alias_claim": {
+   "source": "circuits/alias_claim.circom",
+   "sourceSha256": "0752cddac405896cbc7a5efc76f1756d5844700bfa4105a02d711e32e94b0ad8",
+   "r1csSha256": "6e231b0d46c54f4381ed03aee8dfe69b066fd338d65c0a2e845ef8dcec725567",
+   "wasmSha256": "bb1068192a838487c87d4db5817bc342d5b63e909f7f26e0e9e32c0f03647170",
+   "zkeyInitialSha256": "2a6e155ec7279504a91f5bb0006d12ff7dc6ba87c74613d43a4099e0ecc05ff6",
+   "zkeyFinalSha256": "81773a0a6428d43f7d635e810ac2c6ab937558bb466735f8e0fc03456df4eb72",
+   "verificationKeySha256": "57d0cb6cb99daf26b8fd2c6c2897c88480556b05bcc74db997a89c550ed56300",
+   "verifierSolSha256": "3e6386bf70fb51b5c8dd2b4f5764c2339542035891e8417fe451115ee3f659cb",
+   "verifyFromR1cs": true
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"dependencies":{"buffer":"^6.0.3","circomlibjs":"^0.1.7","ethers":"^6.13.0","snarkjs":"^0.7.5"},"devDependencies":{"vite":"^6.0.0"},"name":"aliaspad-frontend","private":true,"scripts":{"build":"vite build","dev":"vite --host 127.0.0.1 --port 5173","preview":"vite preview --host 127.0.0.1 --port 4173"},"type":"module","version":"0.1.0"}

@@ -1,0 +1,59 @@
+[
+ {
+  "type": "function",
+  "name": "launcherOf",
+  "stateMutability": "view",
+  "inputs": [
+   {
+    "name": "launchId",
+    "type": "uint256"
+   }
+  ],
+  "outputs": [
+   {
+    "type": "address"
+   }
+  ]
+ },
+ {
+  "type": "event",
+  "name": "PrivateLauncherCreated",
+  "inputs": [
+   {
+    "name": "launcher",
+    "type": "address",
+    "indexed": true
+   },
+   {
+    "name": "creator",
+    "type": "address",
+    "indexed": true
+   },
+   {
+    "name": "launchId",
+    "type": "uint256",
+    "indexed": true
+   },
+   {
+    "name": "shieldedPool",
+    "type": "address",
+    "indexed": false
+   },
+   {
+    "name": "targetRaise",
+    "type": "uint256",
+    "indexed": false
+   }
+  ]
+ },
+ {
+  "type": "error",
+  "name": "DuplicateLaunchId",
+  "inputs": []
+ },
+ {
+  "type": "error",
+  "name": "ZeroAddress",
+  "inputs": []
+ }
+]

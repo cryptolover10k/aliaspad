@@ -1,0 +1,61 @@
+{
+ "_comment": "AliasPad runtime config. BSC Testnet (chain 97) ONLY \u2014 never mainnet. Addresses from docs/deploy-record.json (2026-12-30 deploy).",
+ "_relayer_comment": "No relayer is deployed. Empty = copy-payload / self-submit only, labelled in UI.",
+ "capPerAlias": 5,
+ "chainId": 97,
+ "chainName": "BSC Testnet",
+ "deployBlock": 151480584,
+ "contracts": {
+  "poseidonHasher": "0x9d14de87F89Afd3C850f30927036A23A0D042b40",
+  "buyVerifier": "0xDedcF479756F0Af9A8122dB391513fa0fb934b4E",
+  "claimVerifier": "0x85DF48C62c89A4f222417EA85339DCCd51DA1167",
+  "flapPortal": "0x000042108465206185A077Edc3F3fd2b49060000",
+  "privateLauncherFactory": "0xc504D324171832B6E609425373adA5FfDBbB639d",
+  "shieldedPool": "0xd636933CE0D07C96Fb8660784939A1d47cfDD6ED",
+  "shieldedPool001": "0x2027470965BF9EA0c955038e6d4eCAb4b6c91709",
+  "_pools_comment": "shieldedPool = 0.1 tBNB pool (primary ticket, UI joins via this). shieldedPool001 = 0.01 tBNB pool (refund demo launch #2)."
+ },
+ "create": {
+  "_mode_comment": "portal-newLauncher: Portal.newLauncher(factory, abi.encode(PrivateLauncherConfig single tuple)).",
+  "_salt_comment": "Salt mining predicts token = CREATE2(Portal, salt, tokenInitCodeHash) where init code is the EIP-1167 clone of Flap token impl 0x7777c57ff7dc441c1715b2e36fa581c48B782222. Verified against the spike token address.",
+  "metadataPlaceholderCid": "bafkreig4y5nwb4izyilbbmiydumvkld446d4k7j4ohg3x3q2lfel3fo4yq",
+  "_metadata_comment": "PLACEHOLDER CID, not pinned AliasPad metadata. No IPFS pinning wired; demo tokens carry this placeholder and will look broken in Flap UI until real metadata is pinned.",
+  "mode": "portal-newLauncher",
+  "saltLockFeeTbnb": "0.005",
+  "tokenDeployer": "0x000042108465206185A077Edc3F3fd2b49060000",
+  "tokenInitCodeHash": "0xc7e15deb24b23c120ed65985516639441790ec6e89090f4aa0a87169aa9c2730"
+ },
+ "explorerUrl": "https://testnet.bscscan.com",
+ "launches": [
+  {
+   "launchId": 1,
+   "launcher": "0x4F5fdf2A96125367dD615Ca5c7F45DF27a9De675",
+   "name": "AliasPad Demo",
+   "symbol": "ADEMO",
+   "targetTbnb": 3.2,
+   "status": "open",
+   "demo": true
+  },
+  {
+   "launchId": 2,
+   "launcher": "0xB2947184Da514A7A210fe96895cB8eaCe947c049",
+   "name": "AliasPad Refund Demo",
+   "symbol": "AREF",
+   "targetTbnb": 0.02,
+   "status": "refunding",
+   "demo": true
+  }
+ ],
+ "relayerUrl": "",
+ "rpcUrl": "https://bsc-testnet-rpc.publicnode.com",
+ "smallAnonymitySetThreshold": 20,
+ "ticketDenomTbnb": "0.1",
+ "zk": {
+  "_comment": "Fresh single-contribution phase-2 ceremony artifacts (2026-12-30), matching deployed verifiers. Hashes in zk/manifest.json. Lazy-loaded only on Join/Claim proving.",
+  "buyWasm": "zk/alias_buy.wasm",
+  "buyZkey": "zk/alias_buy.zkey",
+  "claimWasm": "zk/alias_claim.wasm",
+  "claimZkey": "zk/alias_claim.zkey"
+ },
+ "_rpc_comment": "Default public RPC (eth_getLogs works; bnbchain dataseed caps log queries). Users can set their own RPC in My notes."
+}

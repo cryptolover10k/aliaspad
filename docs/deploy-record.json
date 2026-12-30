@@ -1,0 +1,219 @@
+{
+ "chainId": 97,
+ "deployer": "0x33c1Fb2CC778898066f59Ec07cCD8E9f25f79c63",
+ "txs": [
+  {
+   "label": "deploy PoseidonHasher",
+   "hash": "0xa3fd22b2ba8a6b563f4e971444a3ef64d42bfcd5b5b6300f032208cfa2033764",
+   "block": 151480584,
+   "gasUsed": "2157126",
+   "contractAddress": "0x9d14de87F89Afd3C850f30927036A23A0D042b40"
+  },
+  {
+   "label": "deploy BuyVerifier",
+   "hash": "0xe873cb554fa99c534b24f400923e285d9f520b6668fe71c06b0595d9110d70ed",
+   "block": 151480590,
+   "gasUsed": "425480",
+   "contractAddress": "0xDedcF479756F0Af9A8122dB391513fa0fb934b4E"
+  },
+  {
+   "label": "deploy ClaimVerifier",
+   "hash": "0x322b87d536d3d95f354fbbb0fa1620b273c87c0fb217d276f9af93d0d4186e5f",
+   "block": 151480600,
+   "gasUsed": "425708",
+   "contractAddress": "0x85DF48C62c89A4f222417EA85339DCCd51DA1167"
+  },
+  {
+   "label": "deploy ShieldedPool 0.1",
+   "hash": "0xb7e679deea9edd599a00e9a8cc532f6413f8b46548293db161dfde759d4164ef",
+   "block": 151480611,
+   "gasUsed": "2514148",
+   "contractAddress": "0xd636933CE0D07C96Fb8660784939A1d47cfDD6ED"
+  },
+  {
+   "label": "deploy ShieldedPool 0.01",
+   "hash": "0x3a96b112582b8d5c924f71dd1d29e2ee66c0416b4f8a5e5da09e384360e4faf3",
+   "block": 151480622,
+   "gasUsed": "2514122",
+   "contractAddress": "0x2027470965BF9EA0c955038e6d4eCAb4b6c91709"
+  },
+  {
+   "label": "deploy PrivateLauncherFactory",
+   "hash": "0x9d1c2a3277f7b02bd65d92b194763abddcf0b625d69bc33db61275999716c862",
+   "block": 151480633,
+   "gasUsed": "5151564",
+   "contractAddress": "0xc504D324171832B6E609425373adA5FfDBbB639d"
+  },
+  {
+   "label": "pool0.1 authorizeFactory",
+   "hash": "0x3b217edcc87b2aa122a2d1cedfcc964c00d1bc5018a44145e0d10bd31fc55f34",
+   "block": 151480642,
+   "gasUsed": "47776"
+  },
+  {
+   "label": "pool0.01 authorizeFactory",
+   "hash": "0xd8cae8804ff16e7fe2675faddee02908da4a60dfa86945ac1db5b7f78388b289",
+   "block": 151480656,
+   "gasUsed": "47776"
+  },
+  {
+   "label": "create demo launch (ADEMO)",
+   "hash": "0x03b6ad579ae929267157a87321d420f7838b9655e9bc7148ecd2b0670d9773c6",
+   "block": 151480667,
+   "gasUsed": "2257950"
+  },
+  {
+   "label": "demo deposit",
+   "hash": "0xeaaa9c7c1c5aa32f34d527a8cfec59e35fac40b235fb44b7fb147534ccad2230",
+   "block": 151480678,
+   "gasUsed": "856366"
+  },
+  {
+   "label": "demo buy",
+   "hash": "0xd80de7a11b557bffa08387bc7739c71d2151e56e518715af62c74dbc59aadaab",
+   "block": 151480697,
+   "gasUsed": "1274508"
+  },
+  {
+   "label": "create refund demo launch (AREF)",
+   "hash": "0x1e91d0a9af2b0ce76131e0eb68383a9530c35495921060065fd70a3b6c8f5024",
+   "block": 151480716,
+   "gasUsed": "2241574"
+  },
+  {
+   "label": "refund-demo deposit",
+   "hash": "0x137b862fdd2ec5b593e1acdec9d0746cfc798927a02834a86b0899a5fb56f86c",
+   "block": 151480728,
+   "gasUsed": "856354"
+  },
+  {
+   "label": "refund-demo buy",
+   "hash": "0x91d53fbc653e9a6b279d7d78c519c3af20ececd72e0ae8bf6efd2a232cc86487",
+   "block": 151480744,
+   "gasUsed": "1274508"
+  },
+  {
+   "label": "refund-demo claimRefund",
+   "hash": "0x0eaabac98515f6d00b50ba62c933174adc9be8b5ebe733498697f3c66521336c",
+   "block": 151481137,
+   "gasUsed": "322248"
+  }
+ ],
+ "startBalanceTbnb": "0.1485021508",
+ "tokenDeployer": "0x000042108465206185A077Edc3F3fd2b49060000",
+ "tokenInitCodeHash": "0xc7e15deb24b23c120ed65985516639441790ec6e89090f4aa0a87169aa9c2730",
+ "tokenImpl": "0x7777c57ff7dc441c1715b2e36fa581c48B782222",
+ "poseidonHasher": "0x9d14de87F89Afd3C850f30927036A23A0D042b40",
+ "buyVerifier": "0xDedcF479756F0Af9A8122dB391513fa0fb934b4E",
+ "claimVerifier": "0x85DF48C62c89A4f222417EA85339DCCd51DA1167",
+ "shieldedPool01": "0xd636933CE0D07C96Fb8660784939A1d47cfDD6ED",
+ "shieldedPool001": "0x2027470965BF9EA0c955038e6d4eCAb4b6c91709",
+ "privateLauncherFactory": "0xc504D324171832B6E609425373adA5FfDBbB639d",
+ "readsAfterDeploy": {
+  "pool01Denom": "0.1",
+  "pool001Denom": "0.01",
+  "pool01DepositCount": "0",
+  "pool001DepositCount": "0",
+  "factoryHub": "0x000042108465206185A077Edc3F3fd2b49060000",
+  "factoryGuardian": "0x00004d58290854c5E9880F4b5B1993c6Ad8b0000",
+  "factoryBeacon": "0x025350A54b649b1Fb427dD9886EED709095fE667",
+  "factoryClaimVerifier": "0x85DF48C62c89A4f222417EA85339DCCd51DA1167",
+  "factoryHasher": "0x9d14de87F89Afd3C850f30927036A23A0D042b40",
+  "launcherCount": "0",
+  "pool01FactoryAuthorized": true,
+  "pool001FactoryAuthorized": true
+ },
+ "saltLockFeeTbnb": "0.005",
+ "demoLaunch": {
+  "label": "create demo launch (ADEMO)",
+  "name": "AliasPad Demo",
+  "symbol": "ADEMO",
+  "launchId": "1",
+  "launcher": "0x4F5fdf2A96125367dD615Ca5c7F45DF27a9De675",
+  "salt": "0x4b602790c5d3175b301866574a19c8e2fd627d794bdde566e70004090696e229",
+  "predictedToken": "0x80f35397b82FC93Cd8060BB6dfd84a75E1f57777",
+  "saltTries": 10705,
+  "targetTbnb": "3.2",
+  "saleDurationSec": 1209600,
+  "epochDurationSec": 86400,
+  "capPerAlias": 5,
+  "shieldedPool": "0xd636933CE0D07C96Fb8660784939A1d47cfDD6ED",
+  "meta": "bafkreig4y5nwb4izyilbbmiydumvkld446d4k7j4ohg3x3q2lfel3fo4yq",
+  "metaIsPlaceholder": true,
+  "createTx": "0x03b6ad579ae929267157a87321d420f7838b9655e9bc7148ecd2b0670d9773c6",
+  "startTime": 1798628017,
+  "saleDeadline": 1799837617,
+  "creator": "0x33c1Fb2CC778898066f59Ec07cCD8E9f25f79c63",
+  "portalFactory": "0xc504D324171832B6E609425373adA5FfDBbB639d",
+  "aliasId": "12659693188536045817244150929799511230598701226796795010902066983248174274271",
+  "depositTx": "0xeaaa9c7c1c5aa32f34d527a8cfec59e35fac40b235fb44b7fb147534ccad2230",
+  "buyTx": "0xd80de7a11b557bffa08387bc7739c71d2151e56e518715af62c74dbc59aadaab",
+  "buyProveMsNode": 3436,
+  "raisedTbnb": "0.1",
+  "ticketsSold": "1",
+  "aliasCount": "1",
+  "anonymitySetPool01": "1",
+  "anonymitySetPool01Final": "1"
+ },
+ "claimProveMsNodeSelfTest": 2758,
+ "refundLaunch": {
+  "label": "create refund demo launch (AREF)",
+  "name": "AliasPad Refund Demo",
+  "symbol": "AREF",
+  "launchId": "2",
+  "launcher": "0xB2947184Da514A7A210fe96895cB8eaCe947c049",
+  "salt": "0xff6606aff522c17f47f672183682faa51ff0d8af73689cfb9b6a165975bfaeef",
+  "predictedToken": "0xD553Ca10952d6bc52612CD68A252Ee48F0db7777",
+  "saltTries": 11612,
+  "targetTbnb": "0.02",
+  "saleDurationSec": 180,
+  "epochDurationSec": 180,
+  "capPerAlias": 5,
+  "shieldedPool": "0x2027470965BF9EA0c955038e6d4eCAb4b6c91709",
+  "meta": "bafkreig4y5nwb4izyilbbmiydumvkld446d4k7j4ohg3x3q2lfel3fo4yq",
+  "metaIsPlaceholder": true,
+  "createTx": "0x1e91d0a9af2b0ce76131e0eb68383a9530c35495921060065fd70a3b6c8f5024",
+  "startTime": 1798628039,
+  "saleDeadline": 1798628219,
+  "creator": "0x33c1Fb2CC778898066f59Ec07cCD8E9f25f79c63",
+  "portalFactory": "0xc504D324171832B6E609425373adA5FfDBbB639d",
+  "aliasId": "15710333684161341979908068244002189868268888839501826272187708750154223238342",
+  "depositTx": "0x137b862fdd2ec5b593e1acdec9d0746cfc798927a02834a86b0899a5fb56f86c",
+  "buyTx": "0x91d53fbc653e9a6b279d7d78c519c3af20ececd72e0ae8bf6efd2a232cc86487",
+  "buyProveMsNode": 2759,
+  "raisedTbnb": "0.01",
+  "refundTx": "0x0eaabac98515f6d00b50ba62c933174adc9be8b5ebe733498697f3c66521336c",
+  "refundProveMsNode": 4069,
+  "refundRecipient": "0x33c1Fb2CC778898066f59Ec07cCD8E9f25f79c63",
+  "launcherBalanceAfterTbnb": "0.0",
+  "claimsPaid": "1",
+  "anonymitySetPool001Final": "1"
+ },
+ "endBalanceTbnb": "0.03626543",
+ "frontend": {
+  "url": "https://aliaspad.govmind.xyz",
+  "vercelAlias": "https://aliaspad.vercel.app",
+  "vercelProject": "aliaspad",
+  "vercelProjectId": "prj_2wAhxJPGmlOwVQ0k266ohUuETYvQ",
+  "deploymentId": "dpl_FN9nGY7SbNMMgN9vzDyrxtEPa6uq",
+  "deploymentUrl": "aliaspad-i9oanlhpg-cryptolover10ks-projects.vercel.app",
+  "domainVerified": true,
+  "state": "READY"
+ },
+ "ipfs": {
+  "status": "placeholder-not-pinned",
+  "cid": "bafkreig4y5nwb4izyilbbmiydumvkld446d4k7j4ohg3x3q2lfel3fo4yq",
+  "note": "No IPFS pinning wired. Demo launches carry this labelled placeholder CID; real metadata needs Flap gateway upload or a pinning account (Pinata/web3.storage) approved by Francis."
+ },
+ "fundingToCompleteDemo": {
+  "ticketsRemaining": 31,
+  "depositsTbnb": "3.1",
+  "estimatedGasTbnb": "0.0071",
+  "deployerBalanceTbnb": "0.03626543",
+  "minimumSendTbnb": "3.071",
+  "recommendedSendTbnb": "3.10",
+  "sendTo": "0x33c1Fb2CC778898066f59Ec07cCD8E9f25f79c63",
+  "demoDeadlineUtc": "2027-01-13T10:53:37Z",
+  "note": "Cap 5/alias: existing demo alias can take 4 more tickets; remaining 27 need at least 6 more aliases (5+5+5+5+5+2)."
+ }
+}
