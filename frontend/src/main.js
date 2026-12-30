@@ -50,6 +50,7 @@ function launchCard(l) {
       ${l.sample ? '<span class="badge sample">SAMPLE DATA</span>' : '<span class="badge live">BSC TESTNET</span>'}
     </div>
     <p class="muted small" style="margin:8px 0 0">${l.status === 'launched' ? 'Launched — claims open' : l.status === 'refunding' ? 'Target missed — refunds open' : `Epoch ${l.epoch} · ${countdown(l.epochEndsAt)}`} · cap ${l.capPerAlias} tickets / alias</p>
+    ${l.demo ? '<p class="muted small" style="margin:4px 0 0">Demo launch — aliases seeded by the builder to complete the raise, not organic users.</p>' : ''}
     <div class="bar"><i style="width:${pct}%"></i></div>
     <div class="kv"><span>Raised / target</span><b>${fmt(l.raisedTbnb)} / ${fmt(l.targetTbnb)} tBNB</b></div>
     <div class="kv"><span>Anonymity set (pool deposits)</span><b>${l.anonymitySet ?? 'unknown'}${l.anonymityFromChain ? ' · from chain' : l.sample ? ' · sample' : ''}</b></div>
@@ -117,6 +118,7 @@ async function screenLaunchDetail(id) {
       ${l.sample ? '<span class="badge sample">SAMPLE DATA</span>' : '<span class="badge live">BSC TESTNET · chain 97</span>'}
     </div>
     <p class="muted">${l.status === 'launched' ? 'Launched — reserve claims open.' : l.status === 'refunding' ? 'Target missed — refunds open.' : `Epoch ${l.epoch} · ${countdown(l.epochEndsAt)} · same ticket terms for everyone; the raise is hard-capped at target — the filling buy launches, later buys revert and notes stay unspent (no pro-rata).`}</p>
+    ${l.demo ? '<p class="muted small">Demo launch — the aliases below were seeded by the builder to complete the raise, not organic users. Every deposit, buy and claim is a real BSC Testnet transaction.</p>' : ''}
     ${anonymityWarning(l)}
     <div class="two">
       <div class="card">

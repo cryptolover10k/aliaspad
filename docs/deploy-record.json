@@ -97,6 +97,396 @@
    "hash": "0x0eaabac98515f6d00b50ba62c933174adc9be8b5ebe733498697f3c66521336c",
    "block": 151481137,
    "gasUsed": "322248"
+  },
+  {
+   "label": "seeded alias#1 ticket 1/5 deposit",
+   "hash": "0x3028c4d6af5356b4c60e2f61fbf76ddba4fc849bb8599399029fe97a65915336",
+   "block": 151496728,
+   "gasUsed": "817121"
+  },
+  {
+   "label": "seeded alias#1 ticket 1/5 buy (prove 3684ms)",
+   "hash": "0x07a6f36faf1f1d4764e24a5159aa760044714e9b6897358dde311731d24ffc92",
+   "block": 151496748,
+   "gasUsed": "1183951"
+  },
+  {
+   "label": "seeded alias#2 ticket 1/5 deposit",
+   "hash": "0x3fff1808c26bed0791db5ce23b94918acc63467c1319e4149be39e3768f00464",
+   "block": 151496760,
+   "gasUsed": "817121"
+  },
+  {
+   "label": "seeded alias#2 ticket 1/5 buy (prove 2698ms)",
+   "hash": "0xde1ff8f059185187c68cf76e887a4cbebb11c318740864cbe9a13b41015bbe80",
+   "block": 151496784,
+   "gasUsed": "1183939"
+  },
+  {
+   "label": "seeded alias#3 ticket 1/5 deposit",
+   "hash": "0x8c947647b70f029feb9e744dad343de2f6331ab64925568d895378219aa3123c",
+   "block": 151496796,
+   "gasUsed": "812076"
+  },
+  {
+   "label": "seeded alias#3 ticket 1/5 buy (prove 2781ms)",
+   "hash": "0x6729d9bdac195ed8a6ec273fe1828001a356beeed77c3c26eac8bef3ab4efc00",
+   "block": 151496813,
+   "gasUsed": "1178882"
+  },
+  {
+   "label": "seeded alias#4 ticket 1/5 deposit",
+   "hash": "0x9e2ecc49ef8f3bee57cae5b3b037f4c119184f638e23584317d8e92c00346908",
+   "block": 151496825,
+   "gasUsed": "817121"
+  },
+  {
+   "label": "seeded alias#4 ticket 1/5 buy (prove 2645ms)",
+   "hash": "0x10c2b8d5bb8fc9bbfa8a4feeb5a0159f188d08469d10d7c571ea486b5b5f54d7",
+   "block": 151496842,
+   "gasUsed": "1183903"
+  },
+  {
+   "label": "seeded alias#5 ticket 1/5 deposit",
+   "hash": "0xd7bd57b1d73e78d40a7d175fc3fe03f8917bf9c040356cb30a8cb9de12f72514",
+   "block": 151496856,
+   "gasUsed": "812076"
+  },
+  {
+   "label": "seeded alias#5 ticket 1/5 buy (prove 2608ms)",
+   "hash": "0xfbbd67d7ef7ba0f16fb8746735ee5b1d1d792b83078481a89bf6971a673d1753",
+   "block": 151496869,
+   "gasUsed": "1178894"
+  },
+  {
+   "label": "seeded alias#6 ticket 1/5 deposit",
+   "hash": "0xfbe5c96046c8018159725b0b4b8ffc8695fd1d836aad239f59597ed7a5b1091d",
+   "block": 151496881,
+   "gasUsed": "812076"
+  },
+  {
+   "label": "seeded alias#6 ticket 1/5 buy (prove 2532ms)",
+   "hash": "0xcb5ba23c485ceb3eaadd5fddfb62df727c2e21e5012f6b2f67a363d37b8e57cc",
+   "block": 151496898,
+   "gasUsed": "1178906"
+  },
+  {
+   "label": "seeded alias#7 ticket 1/1 deposit",
+   "hash": "0x98949818d19af9b260ead93ed1c8df606c1962addfc3f9dba97ea90ef8d39c3f",
+   "block": 151496909,
+   "gasUsed": "807031"
+  },
+  {
+   "label": "seeded alias#7 ticket 1/1 buy (prove 2518ms)",
+   "hash": "0x3f2f40f79c1c08ffa4d57f80c4a4d10fdc38b9fa7c4d679e2dbf166cb8d0062a",
+   "block": 151496928,
+   "gasUsed": "1173861"
+  },
+  {
+   "label": "seeded alias#1 ticket 2/5 deposit",
+   "hash": "0x73c26cf743eec281ebd94280634b5d77395e32273a4f14a268f711a885b23c26",
+   "block": 151496937,
+   "gasUsed": "817121"
+  },
+  {
+   "label": "seeded alias#1 ticket 2/5 buy (prove 2513ms)",
+   "hash": "0x90b2910190c460ea781e446192f2c9835d7936f19e3c18495a3cb0cf5c4e5346",
+   "block": 151496953,
+   "gasUsed": "1139695"
+  },
+  {
+   "label": "seeded alias#2 ticket 2/5 deposit",
+   "hash": "0xfd7849f8c6be1882ca4484e623493979496728859da0129e6e914158671e5c7c",
+   "block": 151496965,
+   "gasUsed": "812076"
+  },
+  {
+   "label": "seeded alias#2 ticket 2/5 buy (prove 2496ms)",
+   "hash": "0xe86f9209b00005b7c2573cc83a3793d4965a9ecb235ad0bfed787caff2b0ec6d",
+   "block": 151496981,
+   "gasUsed": "1134650"
+  },
+  {
+   "label": "seeded alias#3 ticket 2/5 deposit",
+   "hash": "0x8eb0a4090e7cf7dc5e646f27ed7de6563a96bfb3df64e52ddde2c211fbd8bb26",
+   "block": 151497000,
+   "gasUsed": "812076"
+  },
+  {
+   "label": "seeded alias#3 ticket 2/5 buy (prove 2574ms)",
+   "hash": "0xd7733d1cc2e3400527e5328e26af5fb3a4f1fe281e7b390a6417ac08c56f4038",
+   "block": 151497009,
+   "gasUsed": "1134662"
+  },
+  {
+   "label": "seeded alias#4 ticket 2/5 deposit",
+   "hash": "0xa6e2610eee20af5f941cd310dfeb0fe513fac320e017bd493aedaf6f7bf0d3d9",
+   "block": 151497020,
+   "gasUsed": "807019"
+  },
+  {
+   "label": "seeded alias#4 ticket 2/5 buy (prove 2443ms)",
+   "hash": "0xaa31cd821b1793a8d56b6d439f95dcfe86cff1739557630a263a055f515ed4bf",
+   "block": 151497036,
+   "gasUsed": "1129617"
+  },
+  {
+   "label": "seeded alias#5 ticket 2/5 deposit",
+   "hash": "0xcc8d004740590bd5ef83da9f584a73f96e8c1974b65de3d2cbfe21e4b9776195",
+   "block": 151497048,
+   "gasUsed": "812076"
+  },
+  {
+   "label": "seeded alias#5 ticket 2/5 buy (prove 2514ms)",
+   "hash": "0xfabcbef283d726d91ed8b0ed47fb874acb6f3e66946b62b3ce87a45eefb913bd",
+   "block": 151497065,
+   "gasUsed": "1134614"
+  },
+  {
+   "label": "seeded alias#6 ticket 2/5 deposit",
+   "hash": "0xe8bdc7e72db046432c1e9e8b51c67de2c1ae46b039edb9380df5644e8d2d190b",
+   "block": 151497076,
+   "gasUsed": "807019"
+  },
+  {
+   "label": "seeded alias#6 ticket 2/5 buy (prove 2611ms)",
+   "hash": "0x182f8269945968496977efb7e9955653890d8dd163c7b61397eab0064d30f864",
+   "block": 151497093,
+   "gasUsed": "1129629"
+  },
+  {
+   "label": "seeded alias#1 ticket 3/5 deposit",
+   "hash": "0x82a9d546231bc1ea1a0ecb3b2a2aa41b46a3a19b87c482d1a47ccc84577dc7fa",
+   "block": 151497104,
+   "gasUsed": "807031"
+  },
+  {
+   "label": "seeded alias#1 ticket 3/5 buy (prove 2626ms)",
+   "hash": "0x181846c28ab8a2e5a81d942c6da76e5d4c29818624a75c20abfe9b0ee8fc0bd0",
+   "block": 151497121,
+   "gasUsed": "1129629"
+  },
+  {
+   "label": "seeded alias#2 ticket 3/5 deposit",
+   "hash": "0x0d0c2ed4d259b6662594b4e92c453cea212555c464ef76e36cfce1d475f44ccc",
+   "block": 151497133,
+   "gasUsed": "801986"
+  },
+  {
+   "label": "seeded alias#2 ticket 3/5 buy (prove 2629ms)",
+   "hash": "0x1d1996f6ae7c45bfc303682c4c70741cc4d20d1360603ce7d443e61f74469b95",
+   "block": 151497149,
+   "gasUsed": "1124584"
+  },
+  {
+   "label": "seeded alias#3 ticket 3/5 deposit",
+   "hash": "0x4ace6edd341ad1e551dcc15a422dcca2be5c03be5d02aafa0c9489253b267c02",
+   "block": 151497161,
+   "gasUsed": "817121"
+  },
+  {
+   "label": "seeded alias#3 ticket 3/5 buy (prove 2709ms)",
+   "hash": "0x9a768b08965b8083bc276fbc4f6d885d3edcb32244d8609bf64e124ac6beb635",
+   "block": 151497177,
+   "gasUsed": "1139695"
+  },
+  {
+   "label": "seeded alias#4 ticket 3/5 deposit",
+   "hash": "0x06294d32e9a493e8c13edb2be36e57f7d4c9ac7f6f269b0c2f3f506db9cbef9d",
+   "block": 151497189,
+   "gasUsed": "812076"
+  },
+  {
+   "label": "seeded alias#4 ticket 3/5 buy (prove 2739ms)",
+   "hash": "0x3336d0570670edc8ede7c892dd20da68431c09d270a3d81dbcf825800d3e944a",
+   "block": 151497206,
+   "gasUsed": "1134662"
+  },
+  {
+   "label": "seeded alias#5 ticket 3/5 deposit",
+   "hash": "0x087420ddb09dcf865eddecb712641f084b1cd81fd77d572e4c0fb9dcbc0064a0",
+   "block": 151497217,
+   "gasUsed": "812076"
+  },
+  {
+   "label": "seeded alias#5 ticket 3/5 buy (prove 2797ms)",
+   "hash": "0x286e75ac4f286e55804bf3630f2c7a9a64ced0c67244e1a0f48c3fc250e4db0f",
+   "block": 151497235,
+   "gasUsed": "1134662"
+  },
+  {
+   "label": "seeded alias#6 ticket 3/5 deposit",
+   "hash": "0x9450f3166806e1af037259efa5149bcbcce6f3d8999676e7e1e0976aa6cf5075",
+   "block": 151497246,
+   "gasUsed": "807031"
+  },
+  {
+   "label": "seeded alias#6 ticket 3/5 buy (prove 2698ms)",
+   "hash": "0xeee5136224390fd9a3dfb5cc649be0b2f3262093388226ed8da37baf1516c1cc",
+   "block": 151497264,
+   "gasUsed": "1129617"
+  },
+  {
+   "label": "seeded alias#1 ticket 4/5 deposit",
+   "hash": "0x0b01cba08d93be629ad4dbe4b0cb2b2bcaf21af6490f1c6c294372a4add2ab00",
+   "block": 151497274,
+   "gasUsed": "812076"
+  },
+  {
+   "label": "seeded alias#1 ticket 4/5 buy (prove 2688ms)",
+   "hash": "0xfb1083fb5ca3e2cb15446cecdfebbe08650ed88d75feebfab77cbc64bcee1dea",
+   "block": 151497291,
+   "gasUsed": "1134638"
+  },
+  {
+   "label": "seeded alias#2 ticket 4/5 deposit",
+   "hash": "0x0910610ceb3dd07d31326bfe0317fa054940ccd939fa86dd753382686de8fd5f",
+   "block": 151497303,
+   "gasUsed": "807031"
+  },
+  {
+   "label": "seeded alias#2 ticket 4/5 buy (prove 2574ms)",
+   "hash": "0x42e7d68059e69daa4c88b6b937daecc8b6bdd8854a24164d95e55e065d49c6c8",
+   "block": 151497320,
+   "gasUsed": "1129605"
+  },
+  {
+   "label": "seeded alias#3 ticket 4/5 deposit",
+   "hash": "0xbfd248ddac9f534d070d3989c1e28534e40c7205d45e5a033dab38666ec7eab4",
+   "block": 151497331,
+   "gasUsed": "807031"
+  },
+  {
+   "label": "seeded alias#3 ticket 4/5 buy (prove 2708ms)",
+   "hash": "0x39d308f1df5acf91ab573a610799e3f582208efd672954a9d9496354a79f5613",
+   "block": 151497348,
+   "gasUsed": "1129605"
+  },
+  {
+   "label": "seeded alias#4 ticket 4/5 deposit",
+   "hash": "0xcefd65f10db722ba5eb9f28a2e0d8f1aa2fb618d32a39583a4dc237dfa849d0a",
+   "block": 151497360,
+   "gasUsed": "801986"
+  },
+  {
+   "label": "seeded alias#4 ticket 4/5 buy (prove 2560ms)",
+   "hash": "0xda4cc93a238c39305fe718bf4331152a481b4f542bc9f60bece16bcabbbe800d",
+   "block": 151497376,
+   "gasUsed": "1124560"
+  },
+  {
+   "label": "seeded alias#5 ticket 4/5 deposit",
+   "hash": "0x17c49a3ebebd4eafe4fd5aa6bcf2bd277f67ee45befb9305bb16433e3db34419",
+   "block": 151497388,
+   "gasUsed": "812076"
+  },
+  {
+   "label": "seeded alias#5 ticket 4/5 buy (prove 2550ms)",
+   "hash": "0x418ed1fae483a4fa1a5c40330aa7f0859236d12eab41bb1701ace6b0dcd9d505",
+   "block": 151497405,
+   "gasUsed": "1134662"
+  },
+  {
+   "label": "seeded alias#6 ticket 4/5 deposit",
+   "hash": "0x7a1480d3db9b6450fd2d8d68cc907c02c7352019a519eaf9f936d5c1338d89a4",
+   "block": 151497416,
+   "gasUsed": "807031"
+  },
+  {
+   "label": "seeded alias#6 ticket 4/5 buy (prove 2609ms)",
+   "hash": "0x6b5d0cb781a789674c56101ec6b5509554e49502ec682102e199a23024c211a6",
+   "block": 151497432,
+   "gasUsed": "1129605"
+  },
+  {
+   "label": "seeded alias#1 ticket 5/5 deposit",
+   "hash": "0xab3a755c03bc5796ac4189eed29136fc2f05a2aac831e01fe40f23093c1a6ff3",
+   "block": 151497444,
+   "gasUsed": "807031"
+  },
+  {
+   "label": "seeded alias#1 ticket 5/5 buy (prove 2733ms)",
+   "hash": "0x60a53d50861da2c0fee762f731b1674645329072751e369253863b9ef730a881",
+   "block": 151497461,
+   "gasUsed": "1129605"
+  },
+  {
+   "label": "seeded alias#2 ticket 5/5 deposit",
+   "hash": "0xdc2a9bd3766baca18f82ce877778adbec722c36b13d175b0e7d1ad7ea5befbd4",
+   "block": 151497473,
+   "gasUsed": "801986"
+  },
+  {
+   "label": "seeded alias#2 ticket 5/5 buy (prove 2579ms)",
+   "hash": "0x1d87bea8afe1cd8ab7ffaf7bfe4f48a5f5634bda4a39227fbe0b4d2381407cb1",
+   "block": 151497489,
+   "gasUsed": "1124584"
+  },
+  {
+   "label": "seeded alias#3 ticket 5/5 deposit",
+   "hash": "0x3eb9cafa180da923734aea3a8101b5d7f6867a2ff6c03d6e6dc45a76fa993e74",
+   "block": 151497501,
+   "gasUsed": "807031"
+  },
+  {
+   "label": "seeded alias#3 ticket 5/5 buy (prove 2533ms)",
+   "hash": "0xdaf917895d13beb45a66919f390e3872fc3842fe80bdc73c88c93661ae3ce538",
+   "block": 151497517,
+   "gasUsed": "1129629"
+  },
+  {
+   "label": "seeded alias#4 ticket 5/5 deposit",
+   "hash": "0x5cbedfc671072bebc501ab315e317d96170dfe4ca32779790394199195784d3a",
+   "block": 151497528,
+   "gasUsed": "801974"
+  },
+  {
+   "label": "seeded alias#4 ticket 5/5 buy (prove 2769ms)",
+   "hash": "0xbc9ab8696c7d046873672c587a608e031f7becc4ccfeefab64ec3664bab8635a",
+   "block": 151497546,
+   "gasUsed": "1124548"
+  },
+  {
+   "label": "seeded alias#5 ticket 5/5 deposit",
+   "hash": "0x3f422e5a0188f854ec404771b46ac2241c671824857aff20a0eec58ef85edbe4",
+   "block": 151497557,
+   "gasUsed": "801986"
+  },
+  {
+   "label": "seeded alias#5 ticket 5/5 buy (prove 2592ms)",
+   "hash": "0x695d4f00221c667ba60419ddb2b8f0f429371373b3f9c1192f363996e9b6ddea",
+   "block": 151497574,
+   "gasUsed": "1124584"
+  },
+  {
+   "label": "seeded alias#6 ticket 5/5 deposit",
+   "hash": "0xdf373d5a28f44c2c2b2499bc2795ebd1898304ac96e234f27d5b30b67c57efbf",
+   "block": 151497585,
+   "gasUsed": "796941"
+  },
+  {
+   "label": "seeded alias#6 ticket 5/5 buy (prove 2612ms)",
+   "hash": "0x66166906c06339b7d78ef8f69d85d49edf33e13dac237915069dbf4087fe55ad",
+   "block": 151497602,
+   "gasUsed": "5421560"
+  },
+  {
+   "label": "seeded alias#1 ZK claim 1 ticket -> 0x6Df288255a33fb8F668CDDBbB2940EA8dA38b819 (prove 2568ms)",
+   "hash": "0x7e527f8efe5b9b8eb07f18a68eedafc86132c6b02f8ddc83f0265ac0c237ba53",
+   "block": 151497625,
+   "gasUsed": "446126"
+  },
+  {
+   "label": "seeded alias#2 ZK claim 1 ticket -> 0x41093A7A187c7637fe34bf49AcBE1396DAa5bEEF (prove 2648ms)",
+   "hash": "0x1570e21ec5863f24fbfd5582735d1a8a84dba4f8344b329466474e6bbc5fbcb4",
+   "block": 151497642,
+   "gasUsed": "411950"
+  },
+  {
+   "label": "seeded alias#3 ZK claim 1 ticket -> 0x9630a7e70Efc6FE9aDD30E7DF6E264adFd48A2A3 (prove 2666ms)",
+   "hash": "0xd89f0172698a13ac920e719ffabb7593a2c58f46cfe33c8d8aa90ea68b471323",
+   "block": 151497659,
+   "gasUsed": "411938"
   }
  ],
  "startBalanceTbnb": "0.1485021508",
@@ -149,11 +539,11 @@
   "depositTx": "0xeaaa9c7c1c5aa32f34d527a8cfec59e35fac40b235fb44b7fb147534ccad2230",
   "buyTx": "0xd80de7a11b557bffa08387bc7739c71d2151e56e518715af62c74dbc59aadaab",
   "buyProveMsNode": 3436,
-  "raisedTbnb": "0.1",
-  "ticketsSold": "1",
-  "aliasCount": "1",
+  "raisedTbnb": "3.2",
+  "ticketsSold": "32",
+  "aliasCount": "8",
   "anonymitySetPool01": "1",
-  "anonymitySetPool01Final": "1"
+  "anonymitySetPool01Final": "32"
  },
  "claimProveMsNodeSelfTest": 2758,
  "refundLaunch": {
@@ -189,14 +579,14 @@
   "claimsPaid": "1",
   "anonymitySetPool001Final": "1"
  },
- "endBalanceTbnb": "0.03626543",
+ "endBalanceTbnb": "0.4296584539",
  "frontend": {
   "url": "https://aliaspad.govmind.xyz",
   "vercelAlias": "https://aliaspad.vercel.app",
   "vercelProject": "aliaspad",
   "vercelProjectId": "prj_2wAhxJPGmlOwVQ0k266ohUuETYvQ",
-  "deploymentId": "dpl_FN9nGY7SbNMMgN9vzDyrxtEPa6uq",
-  "deploymentUrl": "aliaspad-i9oanlhpg-cryptolover10ks-projects.vercel.app",
+  "deploymentId": "dpl_3mws9D1DWD73234dSnvNBwGGHD63",
+  "deploymentUrl": "aliaspad-7hc68m33w-cryptolover10ks-projects.vercel.app",
   "domainVerified": true,
   "state": "READY"
  },
@@ -205,15 +595,170 @@
   "cid": "bafkreig4y5nwb4izyilbbmiydumvkld446d4k7j4ohg3x3q2lfel3fo4yq",
   "note": "No IPFS pinning wired. Demo launches carry this labelled placeholder CID; real metadata needs Flap gateway upload or a pinning account (Pinata/web3.storage) approved by Francis."
  },
- "fundingToCompleteDemo": {
-  "ticketsRemaining": 31,
-  "depositsTbnb": "3.1",
-  "estimatedGasTbnb": "0.0071",
-  "deployerBalanceTbnb": "0.03626543",
-  "minimumSendTbnb": "3.071",
-  "recommendedSendTbnb": "3.10",
-  "sendTo": "0x33c1Fb2CC778898066f59Ec07cCD8E9f25f79c63",
-  "demoDeadlineUtc": "2027-01-13T10:53:37Z",
-  "note": "Cap 5/alias: existing demo alias can take 4 more tickets; remaining 27 need at least 6 more aliases (5+5+5+5+5+2)."
+ "demoCompletion": {
+  "seededDemo": true,
+  "note": "ADEMO completion aliases seeded by us (7 fresh aliases 5/5/5/5/5/5/1 + original 1/1 alias = 8 aliases, 32 tickets). Not organic users.",
+  "launched": true,
+  "token": "0x80f35397b82FC93Cd8060BB6dfd84a75E1f57777",
+  "pool": "0x2E86FAC9Bce59bc58A84C230a0F71ae83768e368",
+  "pairToken0": "0x80f35397b82FC93Cd8060BB6dfd84a75E1f57777",
+  "pairToken1": "0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd",
+  "reservesRaw": [
+   "800000000000000000000000",
+   "3200000000000000000"
+  ],
+  "raisedTbnb": "3.2",
+  "ticketsSold": "32",
+  "aliasCount": "8",
+  "anonymitySetPool01": "32",
+  "reservePerTicketTokens": "6250.0",
+  "launcherReserveAfterClaimsTokens": "181250.0",
+  "claimsPaid": "3",
+  "claims": [
+   {
+    "aliasIdx": 0,
+    "buyLeafIndex": 1,
+    "recipient": "0x6Df288255a33fb8F668CDDBbB2940EA8dA38b819",
+    "tx": "0x7e527f8efe5b9b8eb07f18a68eedafc86132c6b02f8ddc83f0265ac0c237ba53",
+    "amountTokens": "6250.0"
+   },
+   {
+    "aliasIdx": 1,
+    "buyLeafIndex": 2,
+    "recipient": "0x41093A7A187c7637fe34bf49AcBE1396DAa5bEEF",
+    "tx": "0x1570e21ec5863f24fbfd5582735d1a8a84dba4f8344b329466474e6bbc5fbcb4",
+    "amountTokens": "6250.0"
+   },
+   {
+    "aliasIdx": 2,
+    "buyLeafIndex": 3,
+    "recipient": "0x9630a7e70Efc6FE9aDD30E7DF6E264adFd48A2A3",
+    "tx": "0xd89f0172698a13ac920e719ffabb7593a2c58f46cfe33c8d8aa90ea68b471323",
+    "amountTokens": "6250.0"
+   }
+  ],
+  "aliasTickets": [
+   {
+    "seededAlias": 1,
+    "tickets": 5,
+    "depositTxs": [
+     "0x3028c4d6af5356b4c60e2f61fbf76ddba4fc849bb8599399029fe97a65915336",
+     "0x73c26cf743eec281ebd94280634b5d77395e32273a4f14a268f711a885b23c26",
+     "0x82a9d546231bc1ea1a0ecb3b2a2aa41b46a3a19b87c482d1a47ccc84577dc7fa",
+     "0x0b01cba08d93be629ad4dbe4b0cb2b2bcaf21af6490f1c6c294372a4add2ab00",
+     "0xab3a755c03bc5796ac4189eed29136fc2f05a2aac831e01fe40f23093c1a6ff3"
+    ],
+    "buyTxs": [
+     "0x07a6f36faf1f1d4764e24a5159aa760044714e9b6897358dde311731d24ffc92",
+     "0x90b2910190c460ea781e446192f2c9835d7936f19e3c18495a3cb0cf5c4e5346",
+     "0x181846c28ab8a2e5a81d942c6da76e5d4c29818624a75c20abfe9b0ee8fc0bd0",
+     "0xfb1083fb5ca3e2cb15446cecdfebbe08650ed88d75feebfab77cbc64bcee1dea",
+     "0x60a53d50861da2c0fee762f731b1674645329072751e369253863b9ef730a881"
+    ]
+   },
+   {
+    "seededAlias": 2,
+    "tickets": 5,
+    "depositTxs": [
+     "0x3fff1808c26bed0791db5ce23b94918acc63467c1319e4149be39e3768f00464",
+     "0xfd7849f8c6be1882ca4484e623493979496728859da0129e6e914158671e5c7c",
+     "0x0d0c2ed4d259b6662594b4e92c453cea212555c464ef76e36cfce1d475f44ccc",
+     "0x0910610ceb3dd07d31326bfe0317fa054940ccd939fa86dd753382686de8fd5f",
+     "0xdc2a9bd3766baca18f82ce877778adbec722c36b13d175b0e7d1ad7ea5befbd4"
+    ],
+    "buyTxs": [
+     "0xde1ff8f059185187c68cf76e887a4cbebb11c318740864cbe9a13b41015bbe80",
+     "0xe86f9209b00005b7c2573cc83a3793d4965a9ecb235ad0bfed787caff2b0ec6d",
+     "0x1d1996f6ae7c45bfc303682c4c70741cc4d20d1360603ce7d443e61f74469b95",
+     "0x42e7d68059e69daa4c88b6b937daecc8b6bdd8854a24164d95e55e065d49c6c8",
+     "0x1d87bea8afe1cd8ab7ffaf7bfe4f48a5f5634bda4a39227fbe0b4d2381407cb1"
+    ]
+   },
+   {
+    "seededAlias": 3,
+    "tickets": 5,
+    "depositTxs": [
+     "0x8c947647b70f029feb9e744dad343de2f6331ab64925568d895378219aa3123c",
+     "0x8eb0a4090e7cf7dc5e646f27ed7de6563a96bfb3df64e52ddde2c211fbd8bb26",
+     "0x4ace6edd341ad1e551dcc15a422dcca2be5c03be5d02aafa0c9489253b267c02",
+     "0xbfd248ddac9f534d070d3989c1e28534e40c7205d45e5a033dab38666ec7eab4",
+     "0x3eb9cafa180da923734aea3a8101b5d7f6867a2ff6c03d6e6dc45a76fa993e74"
+    ],
+    "buyTxs": [
+     "0x6729d9bdac195ed8a6ec273fe1828001a356beeed77c3c26eac8bef3ab4efc00",
+     "0xd7733d1cc2e3400527e5328e26af5fb3a4f1fe281e7b390a6417ac08c56f4038",
+     "0x9a768b08965b8083bc276fbc4f6d885d3edcb32244d8609bf64e124ac6beb635",
+     "0x39d308f1df5acf91ab573a610799e3f582208efd672954a9d9496354a79f5613",
+     "0xdaf917895d13beb45a66919f390e3872fc3842fe80bdc73c88c93661ae3ce538"
+    ]
+   },
+   {
+    "seededAlias": 4,
+    "tickets": 5,
+    "depositTxs": [
+     "0x9e2ecc49ef8f3bee57cae5b3b037f4c119184f638e23584317d8e92c00346908",
+     "0xa6e2610eee20af5f941cd310dfeb0fe513fac320e017bd493aedaf6f7bf0d3d9",
+     "0x06294d32e9a493e8c13edb2be36e57f7d4c9ac7f6f269b0c2f3f506db9cbef9d",
+     "0xcefd65f10db722ba5eb9f28a2e0d8f1aa2fb618d32a39583a4dc237dfa849d0a",
+     "0x5cbedfc671072bebc501ab315e317d96170dfe4ca32779790394199195784d3a"
+    ],
+    "buyTxs": [
+     "0x10c2b8d5bb8fc9bbfa8a4feeb5a0159f188d08469d10d7c571ea486b5b5f54d7",
+     "0xaa31cd821b1793a8d56b6d439f95dcfe86cff1739557630a263a055f515ed4bf",
+     "0x3336d0570670edc8ede7c892dd20da68431c09d270a3d81dbcf825800d3e944a",
+     "0xda4cc93a238c39305fe718bf4331152a481b4f542bc9f60bece16bcabbbe800d",
+     "0xbc9ab8696c7d046873672c587a608e031f7becc4ccfeefab64ec3664bab8635a"
+    ]
+   },
+   {
+    "seededAlias": 5,
+    "tickets": 5,
+    "depositTxs": [
+     "0xd7bd57b1d73e78d40a7d175fc3fe03f8917bf9c040356cb30a8cb9de12f72514",
+     "0xcc8d004740590bd5ef83da9f584a73f96e8c1974b65de3d2cbfe21e4b9776195",
+     "0x087420ddb09dcf865eddecb712641f084b1cd81fd77d572e4c0fb9dcbc0064a0",
+     "0x17c49a3ebebd4eafe4fd5aa6bcf2bd277f67ee45befb9305bb16433e3db34419",
+     "0x3f422e5a0188f854ec404771b46ac2241c671824857aff20a0eec58ef85edbe4"
+    ],
+    "buyTxs": [
+     "0xfbbd67d7ef7ba0f16fb8746735ee5b1d1d792b83078481a89bf6971a673d1753",
+     "0xfabcbef283d726d91ed8b0ed47fb874acb6f3e66946b62b3ce87a45eefb913bd",
+     "0x286e75ac4f286e55804bf3630f2c7a9a64ced0c67244e1a0f48c3fc250e4db0f",
+     "0x418ed1fae483a4fa1a5c40330aa7f0859236d12eab41bb1701ace6b0dcd9d505",
+     "0x695d4f00221c667ba60419ddb2b8f0f429371373b3f9c1192f363996e9b6ddea"
+    ]
+   },
+   {
+    "seededAlias": 6,
+    "tickets": 5,
+    "depositTxs": [
+     "0xfbe5c96046c8018159725b0b4b8ffc8695fd1d836aad239f59597ed7a5b1091d",
+     "0xe8bdc7e72db046432c1e9e8b51c67de2c1ae46b039edb9380df5644e8d2d190b",
+     "0x9450f3166806e1af037259efa5149bcbcce6f3d8999676e7e1e0976aa6cf5075",
+     "0x7a1480d3db9b6450fd2d8d68cc907c02c7352019a519eaf9f936d5c1338d89a4",
+     "0xdf373d5a28f44c2c2b2499bc2795ebd1898304ac96e234f27d5b30b67c57efbf"
+    ],
+    "buyTxs": [
+     "0xcb5ba23c485ceb3eaadd5fddfb62df727c2e21e5012f6b2f67a363d37b8e57cc",
+     "0x182f8269945968496977efb7e9955653890d8dd163c7b61397eab0064d30f864",
+     "0xeee5136224390fd9a3dfb5cc649be0b2f3262093388226ed8da37baf1516c1cc",
+     "0x6b5d0cb781a789674c56101ec6b5509554e49502ec682102e199a23024c211a6",
+     "0x66166906c06339b7d78ef8f69d85d49edf33e13dac237915069dbf4087fe55ad"
+    ]
+   },
+   {
+    "seededAlias": 7,
+    "tickets": 1,
+    "depositTxs": [
+     "0x98949818d19af9b260ead93ed1c8df606c1962addfc3f9dba97ea90ef8d39c3f"
+    ],
+    "buyTxs": [
+     "0x3f2f40f79c1c08ffa4d57f80c4a4d10fdc38b9fa7c4d679e2dbf166cb8d0062a"
+    ]
+   }
+  ],
+  "deployerBalanceStartTbnb": "3.53626333",
+  "deployerBalanceEndTbnb": "0.4296584539",
+  "completedAtUtc": "2026-12-30T13:01:26.879Z"
  }
 }

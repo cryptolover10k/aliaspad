@@ -14,8 +14,11 @@ its target, the same proof machinery refunds the ticket.
 and no real funds are involved anywhere in this repository or the demo.**
 
 - Live demo: https://aliaspad.govmind.xyz (static site, client-side proving, no backend)
-- Demo launch #1 "AliasPad Demo" ($ADEMO): 0.1 / 3.2 tBNB raised, 1 alias,
-  anonymity set 1 — shown honestly in the UI, small-set warning included
+- Demo launch #1 "AliasPad Demo" ($ADEMO): **graduated** — 3.2 / 3.2 tBNB
+  raised by 32 shielded tickets under 8 aliases, token live in its Flap
+  pool, reserve claims open (3 claimed by ZK proof, 29 tickets still
+  claimable). The demo aliases were seeded by me to complete the raise —
+  labelled as such, not organic users
 - Refund demo launch #2 ($AREF): bought, missed target, refunded by ZK proof
   on real BSC Testnet (tx hashes below)
 
@@ -87,10 +90,30 @@ clears Flap's graduation floor at 80% pool share), cap 5/alias, 14-day sale,
 | Deposit 0.1 tBNB note (commitment only) | `0xeaaa9c7c…ad2230` | 856,366 |
 | `alias_buy` proof → buy 1 ticket under alias `12659693…4271` | `0xd80de7a1…aadaab` | 1,274,508 |
 
-State read back from chain: raised 0.1 / 3.2 tBNB, tickets sold 1, alias
-count 1, pool anonymity set 1. The remaining 31 tickets (3.1 tBNB in
-deposits) complete a graduated launch; that funding is the one demo step
-still outstanding, and the UI says so rather than faking a full raise.
+**Completion (2026-12-30):** I seeded the remaining 31 tickets myself —
+7 fresh demo aliases (5/5/5/5/5/5/1 tickets, cap respected), each a real
+0.1 tBNB shielded deposit + `alias_buy` proof, interleaved. These are my
+own seeded aliases completing a demo raise, **not organic users**, and the
+site/README label them that way. The filling buy launched in the same
+transaction:
+
+| Step | Tx | Gas |
+|---|---|---|
+| 31 seeded deposits + 31 `alias_buy` buys (all hashes in deploy record) | `0x3028c4d6…15336` … | ~0.81M / ~1.13M each |
+| Filling buy → launch (token `0x80f35397…1f57777`, exactly as predicted) | `0x66166906…fe55ad` | 5,421,560 |
+| ZK claim, seeded alias #1, 6,250 ADEMO → fresh recipient | `0x7e527f8e…ba53` | 446,126 |
+| ZK claim, seeded alias #2, 6,250 ADEMO → fresh recipient | `0x1570e21e…5fbcb4` | 411,950 |
+| ZK claim, seeded alias #3, 6,250 ADEMO → fresh recipient | `0xd89f0172…1323` | 411,938 |
+
+State read back from chain after completion: raised 3.2 / 3.2 tBNB, tickets
+sold 32, alias count 8, pool anonymity set 32 deposits, `launched = true`.
+Token $ADEMO `0x80f35397b82FC93Cd8060BB6dfd84a75E1f57777` (1,000,000
+supply); Flap pool `0x2E86FAC9Bce59bc58A84C230a0F71ae83768e368` seeded
+800,000 ADEMO / 3.2 WBNB (80/20), LP minted to the dead address (burned;
+launcher and deployer hold 0 LP). Reserve 200,000 ADEMO held by the
+Launcher, 6,250 per ticket; 3 tickets claimed by proof to fresh addresses
+(relayer-style submission, recipient bound in proof), 181,250 ADEMO /
+29 tickets still claimable so the claimable state is visible to judges.
 
 **Refund demo launch #2 — AliasPad Refund Demo ($AREF), 0.01 pool, target
 0.02 tBNB, 180-second sale:**
@@ -156,8 +179,9 @@ not a footnote to hide.
 
 ### Check it yourself in 2 minutes
 
-1. Open the demo, launch #1: raised 0.1 / 3.2, one alias, anonymity set 1,
-   small-set warning. Every value is read from chain in your browser.
+1. Open the demo, launch #1: launched, raised 3.2 / 3.2, eight aliases
+   (seeded by me to complete the demo — labelled), anonymity set 32.
+   Every value is read from chain in your browser.
 2. Click the Launcher address → BSC Testnet explorer. Compare `raised()`,
    `aliasCount()`, and the `TicketBought` event (alias ID + counts, no
    wallet) with the deposit tx (commitment + 0.1 tBNB, no alias).
@@ -174,9 +198,9 @@ not a footnote to hide.
   creator address at launch, and the UI says so on the Create screen.
 - The graduated-launch path is proven three ways: real testnet spike
   (non-ZK), fork test against the live Portal with real ZK proofs (32 buys →
-  launch → claim), and the live demo launch seeded with its first shielded
-  ticket. Completing the demo raise needs 3.1 tBNB more in testnet deposits
-  — a funding step, not a code step.
+  launch → claim), and the live demo launch itself — 32 shielded tickets
+  under 8 aliases (seeded by me, labelled), graduated into its Flap pool,
+  with 3 reserve claims paid by ZK proof and 29 tickets still claimable.
 - Honest limits are in the UI where they bite (small anonymity set, Sybil
   cap, placeholder metadata CID, no relayer deployed), not only in this file.
 
